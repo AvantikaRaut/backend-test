@@ -1,0 +1,24 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GravityBackend", "GravityBackend.csproj", "{3EE12DE3-872B-DB2F-E9B5-23EE02B8EB1F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{3EE12DE3-872B-DB2F-E9B5-23EE02B8EB1F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3EE12DE3-872B-DB2F-E9B5-23EE02B8EB1F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3EE12DE3-872B-DB2F-E9B5-23EE02B8EB1F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3EE12DE3-872B-DB2F-E9B5-23EE02B8EB1F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {028206F9-0D40-40AE-9A61-4098F96F4E37}
+	EndGlobalSection
+EndGlobal
