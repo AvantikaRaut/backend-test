@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GravityBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+f897b6e7415ee2384eb24e313835e7c5e6f4dd43")]
 [assembly: System.Reflection.AssemblyProductAttribute("GravityBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GravityBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
